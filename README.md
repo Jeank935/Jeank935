@@ -1,5 +1,5 @@
-## Hi there 👋
-# 👋 About Me / Sobre Mí
+## Hi there 
+#  About Me / Sobre Mí
 
 <details>
 <summary>🇺🇸 English Version</summary>
